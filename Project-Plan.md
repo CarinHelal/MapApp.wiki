@@ -11,11 +11,11 @@
         	    <li> nowplaying website</li>
 </ul>
 
-Identify gaps and user pain points of COMPETITORS
+Identify gaps and user pain points of competitors
 Determine popular activities and interests within the target demographic
 Onboarding = connect an existing social media account
 
-#Idea = social networking app focused on facilitating in-person meetups within the same city
+# Idea = social networking app focused on facilitating in-person meetups within the same city
         match with ppl your age based on social media profile, 18+ and within 5yrs of age
 	users can share what events they are attending or would like to attend anonymously  
 	tab for events gathers events from many sources to show events for the next 3 days
@@ -24,7 +24,7 @@ Onboarding = connect an existing social media account
 
   Who?  introverts who want to make friends in the same city/ neighborhood 
 
-#Technical Security Measures: 
+# Technical Security Measures: 
 			     Data Encryption: Encrypt sensitive data both in transit and at rest.
 			     Use HTTPS for all communications between the app and the server.
 					
@@ -35,18 +35,18 @@ Onboarding = connect an existing social media account
 						      Keep all libraries and dependencies up to date to protect against known vulnerabilities.
 
 
-#Details  Main page to like a discord home page/chat stack that is public  
+# Details  Main page to like a discord home page/chat stack that is public  
 			Another page would be for the events happening that week 
 			No chat feature in the app, people would have to share a social media account and chat on other social media platform.
                         Events would be gathered from popular sites that post events and user created events. 
 			Filters to sort events by age or hobby ex: 55+ events, kids events, youth events, adult events, music, sports 
 
-#PRIVACY    Allow users to control who can see their profile and activity (e.g., public, friends only, private).
+# PRIVACY    Allow users to control who can see their profile and activity (e.g., public, friends only, private).
 	    Provide options to hide specific personal information (e.g., last name, contact info).
 
-	#EVENT PRIVACY	Enable users to control the visibility of their event attendance (e.g., visible to friends, anonymous).
+	# EVENT PRIVACY	Enable users to control the visibility of their event attendance (e.g., visible to friends, anonymous).
 	
-	#SAFETY
+	# SAFETY
                 Reporting and blocking features
 	        Establish clear community guidelines and terms of service / Communicate zero tolerance for inappropriate behavior.
 	        Use AI tools to detect and flag suspicious behavior or content.
