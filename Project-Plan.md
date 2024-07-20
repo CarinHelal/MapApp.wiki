@@ -11,7 +11,9 @@
         	    <li> todointoronto</li>
         	    <li> nowplaying website</li>
 </ul>
+
 # Features 
+
 <ul>
 <li>Determine popular activities and interests within the target demographic</li>
 <li>Onboarding = connect an existing social media account</li>
@@ -43,13 +45,14 @@
             Events would be gathered from popular sites that post events and user created events. 
 	    Filters to sort events by age or hobby ex: 55+ events, kids events, youth events, adult events, music, sports 
 
-# PRIVACY   Allow users to control who can see their profile and activity (e.g., public, friends only, private).
+# Privacy   
+            Allow users to control who can see their profile and activity (e.g., public, friends only, private).
 	    Provide options to hide specific personal information (e.g., last name, contact info).
 
-	# EVENT PRIVACY	
+	### Event Privacy	
                 Enable users to control the visibility of their event attendance (e.g., visible to friends, anonymous).
 	
-	# SAFETY
+	### Safety
                 Reporting and blocking features
 	        Establish clear community guidelines and terms of service / Communicate zero tolerance for inappropriate behavior.
 	        Use AI tools to detect and flag suspicious behavior or content.
