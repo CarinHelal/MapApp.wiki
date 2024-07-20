@@ -32,23 +32,23 @@
 
 ## Technical Security Measures 
 
-         Data Encryption: Encrypt sensitive data both in transit and at rest.
+    Data Encryption: Encrypt sensitive data both in transit and at rest.
 			      Use HTTPS for all communications between the app and the server.
 					
-	     Secure Authentication: Implement multi-factor authentication (MFA) for an added layer of security.
+    Secure Authentication: Implement multi-factor authentication (MFA) for an added layer of security.
 				    Use secure token-based authentication methods (e.g., JWT).
-
-	     Regular Security Audits: Conduct regular security audits and vulnerability assessments.
+    
+    Regular Security Audits: Conduct regular security audits and vulnerability assessments.
 			              Keep all libraries and dependencies up to date to protect against known vulnerabilities.
 
 ## Privacy   
-        Allow users to control who can see their profile and activity (e.g., public, friends only, private).
-	    Provide options to hide specific personal information (e.g., last name, contact info).
+       Allow users to control who can see their profile and activity (e.g., public, friends only, private).
+       Provide options to hide specific personal information (e.g., last name, contact info).
 
   ### Event Privacy	
         Enable users to control the visibility of their event attendance (e.g., visible to friends, anonymous).
 	
   ### Safety
-        Reporting and blocking features
-        Establish clear community guidelines and terms of service / Communicate zero tolerance for inappropriate behavior.
-        Use AI tools to detect and flag suspicious behavior or content.
+       Reporting and blocking features
+       Establish clear community guidelines and terms of service / Communicate zero tolerance for inappropriate behavior.
+       Use AI tools to detect and flag suspicious behavior or content.
