@@ -17,23 +17,16 @@
 <ul>
 <li>Main page will be a chat stack that is public, where any user can share an event they will be going to</li>
 <li>Onboarding will be done by connecting an existing social media account</li>
-<li>match users based on their age based and location</li>
+<li>match users based on their age and location</li>
 <li>users can share what events they are attending or would like to attend anonymously</li>
 <li>Events tab gathers events from many sources to show events for the next 3 days </li>
-<li>Filters to sort events by age or hobby ex: 55+ events, kids events, youth events, adult events, music, sports</li>
+<li>Filters to sort events by age or hobby Ex: 55+ events, kids events, youth events, adult events, music, sports</li>
 </ul>
-
-## Idea 
-  Social networking app focused on facilitating in-person meetups within the same city
-
-  WHY?  to connect ppl to attend events together and make friends, also for people to know what events are happening in their area
-
-  Who?  introverts who want to make friends in the same city/ neighborhood 
 
 ## Technical Security Measures 
 
     Data Encryption: Encrypt sensitive data both in transit and at rest.
-		     Use HTTPS for all communications between the app and the server.
+		       Use HTTPS for all communications between the app and the server.
 					
     Secure Authentication: Implement multi-factor authentication (MFA) for an added layer of security.
 		           Use secure token-based authentication methods (e.g., JWT).
