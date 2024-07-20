@@ -43,13 +43,13 @@ Who?
 
 
 How will i create it? 
-			      Main page to like a discord home page/chat stack that is public  
-			      Another page would be for the events happening that week 
-			      no chat feature in the app, people would have to share a social media account and chat with other on other social media platform 
+			 Main page to like a discord home page/chat stack that is public  
+			 Another page would be for the events happening that week 
+			 no chat feature in the app, people would have to share a social media account and chat with other on other social media platform 
 
-			      Events would be gathered from popular sites that post events 
-			      & user created events on Facebook or other social media sites that lets users create events(Eventbrite, meetup)
-			      filters to sort events by age or hobby ex: 55+ events, kids events, youth events, adult events, music, sports 
+			Events would be gathered from popular sites that post events 
+			& user created events on Facebook or other social media sites that lets users create events(Eventbrite, meetup)
+			filters to sort events by age or hobby ex: 55+ events, kids events, youth events, adult events, music, sports 
 	PRIVACY	
 			      Allow users to control who can see their profile and activity (e.g., public, friends only, private).
 			      Provide options to hide specific personal information (e.g., last name, contact info).
