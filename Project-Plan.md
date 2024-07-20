@@ -1,12 +1,14 @@
 # MapApp
 MapAppProject
-Competitors = Spontacts
-              Meetup
-  	          Bumble BFF
-  	          Facebook Groups
-        	    Eventbrite
-        	    todointoronto
-        	    nowplaying website
+<ul> 
+<li>Competitors =  Spontacts</li>
+                    <li>Meetup</li>
+  	            <li> Bumble BFF</li>
+  	            <li> Facebook Groups</li>
+        	    <li> Eventbrite</li>
+        	    <li> todointoronto</li>
+        	    <li> nowplaying website</li>
+</ul>
 
 Identify gaps and user pain points of COMPETITORS
 Determine popular activities and interests within the target demographic
